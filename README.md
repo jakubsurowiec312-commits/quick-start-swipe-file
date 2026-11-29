@@ -4,7 +4,7 @@
 
 If you run a small service business, the fastest way to improve your customer messages is not to write from scratch: it is to start from something that already works and adapt it. This bundle gives you both halves — the examples to copy and the prompts to generate your own.
 
-> **Get the bundle:** https://payhip.com/b/Lh8E5 — **$20** (was $35), instant download.
+> **Get the bundle:** https://payhip.com/b/Lh8E5 — **$35**, instant download.
 
 This repository is the public product page. The files themselves are delivered by Payhip after purchase.
 
@@ -13,7 +13,7 @@ This repository is the public product page. The files themselves are delivered b
 **1. Quick-Start Swipe File — 15 real-world examples & fill-in templates**
 Fifteen worked examples you can copy, adapt and send the same day, plus fill-in templates so you can build your own versions instead of starting from a blank page.
 
-**2. 40 AI Prompts for Small Service Businesses** (full pack, normally $12 on its own)
+**2. 40 AI Prompts for Small Service Businesses** (full pack, $12 on its own)
 Copy-and-paste prompts for ChatGPT, Claude or Gemini covering quotes, three-tier pricing, follow-ups, handling "too expensive", getting customers, reviews, late payments, scheduling, marketing and business admin.
 
 Product page for the prompts pack: https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses
@@ -26,7 +26,7 @@ Product page for the prompts pack: https://github.com/jakubsurowiec312-commits/a
 
 ## Price
 
-**$20** for the bundle, down from $35. Everything is delivered instantly by Payhip; nothing is shipped.
+**$35** for the bundle. Everything is delivered instantly by Payhip; nothing is shipped.
 
 ## Note
 
